@@ -1,0 +1,13 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id=",=^8MS)}!Bm8#AXMO~~y">sprite</variable><variable id="buZ27d0:jj*sj)c@HS]T">de draai</variable></variables><block type="basic_show_arrow" id="-Cz=Me.oY;ZN.wx?*vB," disabled-reasons="pxt_automatic_disabled" x="213" y="-24"><value name="i"><shadow type="device_arrow" id="7ppUU@TjL/VX~`)!c1k," disabled-reasons="pxt_automatic_disabled"><field name="arrow">ArrowNames.North</field></shadow></value><next><block type="game_pause" id="=-U!uufZy+tGhv~(UBmh" disabled-reasons="pxt_automatic_disabled"></block></next></block><block type="device_forever" id="*TfpN.tM75YmIVHe{{XW" x="0" y="0"><statement name="HANDLER"><block type="device_show_leds" id="F;wUb5$1GcIC#w2Tev]#"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        # . . . # 
+        . # # # .
+        `</field></block></statement></block><block type="device_build_image" id="~1*.-gYfhbKC4h!eg.GK" disabled-reasons="pxt_automatic_disabled" x="398" y="108"><field name="LEDS">`
+        . # . # . 
+        # # # # # 
+        # # # # # 
+        . # # # . 
+        . . # . .
+        `</field></block><block type="control_in_background" id="@P.*[^wF8aOj=b=U%Z!L" x="105" y="373"><statement name="HANDLER"><block type="controls_repeat_ext" id="j6vOIPOr|ETV@,g=dwIu"><value name="TIMES"><shadow type="math_whole_number" id="eECt:SMH*`.=.;?hsT8W"><field name="NUM">8</field></shadow></value><statement name="DO"><block type="device_plot" id="d+`5ZrJR]MJVA=sJnZm("><value name="x"><shadow type="math_number_minmax" id="veIS!(NddlFJo5:cWmc}"><mutation min="0" max="4" label="X" precision="1"></mutation><field name="SLIDER">4</field></shadow></value><value name="y"><shadow type="math_number_minmax" id="%V2FQ^/OM)3in^h[xfUe"><mutation min="0" max="4" label="Y" precision="1"></mutation><field name="SLIDER">4</field></shadow></value></block></statement><next><block type="control_wait_for_event" id="aIJTxTN*`~T.I*?E[PT1"><value name="src"><shadow type="math_number" id="Wk`QUCzl2]UQS15v4%X5"><field name="NUM">1</field></shadow></value><value name="value"><shadow type="math_number" id="mW7NrEJETt+C_^O!T*v#"><field name="NUM">20</field></shadow></value></block></next></block></statement></block></xml>
